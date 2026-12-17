@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "status": "calibration required",
+  "reference_assets": [
+    {
+      "id": "CARREY-v1",
+      "path": "chatgpt-packet/carrey-reference.webp",
+      "git_blob_sha": "45de57e47580fe4f98ff5b4bb8cbbc1b2bfc3dce",
+      "role": "canonical character reference",
+      "calibration": {
+        "height_unit": 1,
+        "head_height_ratio": null,
+        "eye_spacing_ratio": null,
+        "eye_width_ratio": null,
+        "shoulder_width_ratio": null,
+        "limb_ratios": null,
+        "neutral_color_swatches": null,
+        "approved_turnaround_ids": []
+      }
+    },
+    {
+      "id": "WARREN-v1",
+      "path": "chatgpt-packet/warren-reference.webp",
+      "git_blob_sha": "dc65eca33542a0af72f61c31fb7de2497f870ba1",
+      "role": "canonical character reference",
+      "calibration": {
+        "height_in_carrey_units": null,
+        "head_height_ratio": null,
+        "eye_spacing_ratio": null,
+        "eye_width_ratio": null,
+        "shoulder_width_ratio": null,
+        "limb_ratios": null,
+        "neutral_color_swatches": null,
+        "approved_turnaround_ids": []
+      }
+    },
+    {
+      "id": "FARM-GATE-v1",
+      "path": "chatgpt-packet/gate-setting-reference.webp",
+      "git_blob_sha": "f98a5be0ec929735980cde30e39bbffe0ec6ba85",
+      "role": "canonical set reference",
+      "calibration": {
+        "map_id": null,
+        "gate_height_in_carrey_units": null,
+        "hinge_side": null,
+        "landmarks": null,
+        "prop_dimensions": null,
+        "neutral_color_swatches": null
+      }
+    },
+    {
+      "id": "STYLE-PROOF-v1",
+      "path": "chatgpt-packet/style-proof-33s.mp4",
+      "git_blob_sha": "fc02d022df5465f4acde8b9d89638bab594cec0f",
+      "role": "approved visual proof; preserve"
+    },
+    {
+      "id": "GIBBLET-pending",
+      "role": "do not generate as new identity; require approved reference if used"
+    }
+  ],
+  "voice_assets": [
+    {
+      "id": "WARREN-VOICE-v1",
+      "preset": "avocado_v2:vdc_22255",
+      "approved_audio_reference_id": null,
+      "notes": "original game voice; older, natural nasal warmth, clean and dry"
+    },
+    {
+      "id": "CARREY-VOICE-v1",
+      "preset": "avocado_v2:goofy_clown",
+      "approved_audio_reference_id": null,
+      "notes": "original game voice; selective vocal reactions"
+    }
+  ],
+  "notes": "Pinned Git blob hashes are verified; exact dimensions, color samples, turnaround IDs and voice audio IDs must be calibrated before approval. Null means unknown, not zero or accepted."
+}
