@@ -24,10 +24,13 @@ def main():
         require(key not in seen, "duplicate shot revision")
         accepted=s["status"]=="approved"
         r=s.get("review",{}); checks=r.get("checks",{})
-        if isinstance(r.get("first_pass"),bool): first.append(r["first_pass"])
+        if s.get("revision")==1 and isinstance(r.get("first_pass"),bool): first.append(r["first_pass"])
         for c in CHECKS:
             q=checks.get(c,{}); result=q.get("result")
-            if result=="na" and present(q.get("evidence")): continue
+            if result=="na" and present(q.get("evidence")):
+                if accepted and c in ("identity","proportions","props","geography","action_endpoint","clean_audio","lesson"):
+                    require(False,f"critical check {c} cannot be N/A")
+                continue
             total+=1
             if result in ("pass","fail") and present(q.get("evidence")): reviewed+=1
             if result=="pass" and present(q.get("evidence")): passed+=1
@@ -47,6 +50,7 @@ def main():
             for c in ("reviewer","date","contact_sheet_id"): require(present(r.get(c)),f"missing review {c}")
             require(isinstance(r.get("first_pass"),bool),"first-pass outcome missing")
             require(present(s.get("calibration_report_id")),"approved calibration report required")
+            require(not str(s.get("calibration_report_id")).startswith("GC-CAL-20261216-REFS-v1"),"provisional reference calibration alone is not an approval")
             for f in ("first","middle","last"): require(present(s.get("frames",{}).get(f)),f"missing {f} frame")
             for k in ("model","prompt_id","settings","clip_id"): require(present(s.get("source",{}).get(k)),f"source {k} missing")
             for k in ("size","angle","lens","movement","axis"): require(present(s.get("camera",{}).get(k)),f"camera {k} missing")
@@ -77,3 +81,4 @@ def main():
     print("Metadata validation complete; draft shots are NOT approved.")
     return 0
 if __name__=="__main__": raise SystemExit(main())
+
