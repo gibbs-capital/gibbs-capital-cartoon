@@ -3,6 +3,13 @@ Draft for Caleb/Muse, 16:9, 5:00 target. Each numbered sequence ≈30 seconds an
 
 ## 25 — Pay Yourself FIRST (Save First, Spend Second)
 **Lesson:** Setting aside money for a goal before discretionary spending can help build savings; essential needs and obligations still matter.
+
+**Required cause-and-effect teaching beat (1:30–2:30 fair):** Carrey spends first and cannot save toward the toy; repeat planned set-aside.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey spent all his chore money before he saved for what he really wanted. Setting aside money for a goal first helps him avoid spending it by accident.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Carrey shakes empty pockets at fair; one lint bunny hops out and waves.
 2. 0:30 — Gibblet earns fictional $10 doing age-appropriate chores, wants fair games and a $20 toy. Carrey runs toward candy booth.
 3. 1:00 — Gibblet plans $3 for savings and $7 for fair spending, with no essential bills in this child example; jars clearly labeled.
@@ -17,6 +24,13 @@ Draft for Caleb/Muse, 16:9, 5:00 target. Each numbered sequence ≈30 seconds an
 
 ## 26 — The Basket Tipped Over (Needs vs Wants)
 **Lesson:** Needs are essential in context; wants are optional and can be planned for. Different households have different needs.
+
+**Required cause-and-effect teaching beat (1:00–2:00 basket):** Carrey fills wants before essentials, tipping a finite budget; reorder by needs first.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey put all the things he wanted in the basket before checking what he needed. A budget helps us pay for the important things and plan what we can spend on extras.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Tower of toys in Carrey’s basket tips into soft pile; his face pops out wearing a ridiculous plush helmet.
 2. 0:30 — Gibblet helps plan a fictional $20 shopping budget. Necessary food $8 and soap $2 shown first; two distinct baskets.
 3. 1:00 — Wants: candy $4, toy $8, sparkly hat $5. Cannot afford all remaining wants with $10; Carrey tries stuffing them under groceries.
@@ -31,6 +45,13 @@ Draft for Caleb/Muse, 16:9, 5:00 target. Each numbered sequence ≈30 seconds an
 
 ## 27 — Tiny Snowball, HUGE Hill (Compounding)
 **Lesson:** Reinvested growth can compound on the increased base; returns fluctuate and losses can compound too.
+
+**Required cause-and-effect teaching beat (1:30–2:30 snowball):** Gibblet's snowball collects new snow on both the original and added snow; compare fixed 10% example and melting.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “When the snowball grows, its new snow can collect more snow too. That's compounding: growth on the original amount and earlier growth, though money can also lose value.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Tiny snowball transforms into massive rolling ball, chicken hops safely onto a snowbank before it passes.
 2. 0:30 — Gibblet and Warren roll two small snowballs: one collects new snow, other repeatedly loses its outer layer.
 3. 1:00 — Hypothetical fixed 10% annual growth: $100→$110 after first year. Number overlays on one snowball, label example not prediction.
@@ -45,6 +66,13 @@ Draft for Caleb/Muse, 16:9, 5:00 target. Each numbered sequence ≈30 seconds an
 
 ## 28 — All Eggs. One Basket. (Diversify the Crops)
 **Lesson:** Diversification reduces some concentration risks but does not prevent all losses; many exposures may share the same risks.
+
+**Required cause-and-effect teaching beat (1:30–2:30 basket and fields):** Carrey puts every egg in one basket, then all corn in one field; one accident affects everything. Separate exposure; weather can affect all.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey put everything in one place, so one problem hurt everything at once. Spreading across different risks can reduce that danger, but it can't remove every risk.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Carrey carries every egg in one basket, trips into straw; eggs bounce into soft hay in slow motion with comic percussion.
 2. 0:30 — Gibblet compares Farm A all corn versus Farm B corn, beans and apples. Show separate rows, similar budget.
 3. 1:00 — Crop-specific pest damages corn; A loses much of harvest, B has other crops. Carrey's egg basket analog returns.
@@ -59,6 +87,13 @@ Draft for Caleb/Muse, 16:9, 5:00 target. Each numbered sequence ≈30 seconds an
 
 ## 29 — Best Lemonade. Zero Customers. (Advertising Is a Sign)
 **Lesson:** Marketing helps customers discover value, but its cost and effectiveness must be measured; no misleading claims.
+
+**Required cause-and-effect teaching beat (1:30–2:30 sign):** Carrey builds huge costly sign without reaching buyers; compare added sales contribution and ad cost.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey paid for attention, not necessarily customers. Good advertising helps people find the product, and we check whether it brought in enough extra business to cover what it cost.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Huge sign rolls over empty lemonade stand, Carrey pops from behind it waving; no lemonade left on display.
 2. 0:30 — Gibblet makes good product and sets price, but customers walk past unaware. Quiet wide shot with tumbleweed (actually rolling lemon).
 3. 1:00 — Carrey buys oversized flashy sign, blocks sidewalk and stand; huge letters draw admiration, not purchases.
@@ -73,6 +108,13 @@ Draft for Caleb/Muse, 16:9, 5:00 target. Each numbered sequence ≈30 seconds an
 
 ## 30 — 20 Years... 5 Minutes (Reputation)
 **Lesson:** Trust builds through repeated honest conduct and can be damaged quickly; repair requires accountability and time.
+
+**Required cause-and-effect teaching beat (1:30–2:30 fence):** Carrey shortcuts promised amount; trusted customers now doubt reliability. Correct underfilled order honestly.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey tried to save a minute by breaking a promise. Trust grows every time people can count on you, but a shortcut can undo a lot of that work.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Fence assembled plank by plank over years falls like dominoes after one shortcut; Carrey stands holding last plank.
 2. 0:30 — Gibblet's farm earns trust over repeated seasons: accurate measures, honest prices, reliable deliveries. Warm close-ups customers returning.
 3. 1:00 — Hectic order day; Carrey suggests shortcut silently by swapping a full basket for a visibly underfilled one (Gibblet catches it before delivery).
@@ -87,6 +129,13 @@ Draft for Caleb/Muse, 16:9, 5:00 target. Each numbered sequence ≈30 seconds an
 
 ## 31 — The Bank App Went DARK (Bank Outage Day)
 **Lesson:** Temporary access issues are distinct from loss of ownership or insolvency. Plan safe alternatives, keep records, and rely on verified bank communications.
+
+**Required cause-and-effect teaching beat (1:00–2:00 outage):** Carrey confuses dark app with vanished money; restore calm by checking official status and records with adult.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey thought that because the screen went dark, the money was gone. In this story it's an access problem, so we check the official notice and records instead of guessing.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Payment app goes dark, Carrey panics, phone screen reflected in enormous eyes. No real bank logo or financial details.
 2. 0:30 — Gibblet needs to pay for supplies. Network outage sign; calm staff explain app temporarily unavailable in fictional story.
 3. 1:00 — Camera cuts to symbolic vault and ledger remaining intact in this scenario, not a claim every outage is harmless.
@@ -101,6 +150,13 @@ Draft for Caleb/Muse, 16:9, 5:00 target. Each numbered sequence ≈30 seconds an
 
 ## 32 — Young Gibblet's Farm (Graduation)
 **Lesson:** Integrate ownership, business quality, valuation, emotions and responsible personal money habits. Lifelong learning rather than a promise of wealth.
+
+**Required cause-and-effect teaching beat (3:00–3:30 final gates):** Carrey impulsively rushes familiar gates and falls into straw; Gibblet applies the lessons, then the pair repeats calmer actions.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey kept getting into trouble by rushing past the facts. Now he knows to understand the business, check the numbers, leave room for mistakes, and pause when his feelings tell him to hurry.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Seven padlocks clack open in rhythm; Carrey trips on ribbon and lands in straw graduation pile, cap on nose.
 2. 0:30 — Gibblet receives fictional opportunity to manage a small model farm; family/community celebrates learning, not a brokerage sign-up.
 3. 1:00 — First challenge: explain what he owns and how it earns money. He identifies customers, costs and actual earnings; pie-to-farm visual callback.
