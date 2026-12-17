@@ -11,8 +11,8 @@ High-quality 3D animated family-movie look: Pixar-grade rendering, warm farm lig
 ## Warren voice
 - Character: warm, rumpled, grandfatherly American Midwest; slow, unhurried, amused; never shouts, never lectures. Dry one-liners with a pause before the punch word.
 - Example approved line: "Seven gates, son. One wrong... no farm."
-- TTS reference used by Ue: voice `avocado_v2:vdc_22255` ("Rumpled Armchair"). If generating voice in another tool, match: older male, warm gravel, gentle humor, conversational pace ~130 wpm, slight smile in the voice.
-- Carrey voice: essentially none. Occasional nonverbal reactions only (gasp, whimper, manic giggle) — never dialogue. Ue's earlier reaction voice was `avocado_v2:vdc_11866`; silence is preferred.
+- TTS reference used by Ue: voice `avocado_v2:vdc_22255` ("Rumpled Armchair"). Use the exact original approved preset and original game reference sample; do not substitute another voice. Older male, warm naturally slightly nasal resonance, gentle humor, conversational pace ~130 wpm, slight smile. No static, synthetic haze, metallic distortion or overprocessing; listen before accepting.
+- Carrey voice: essentially none. Occasional nonverbal reactions only (gasp, whimper, manic giggle) — never dialogue. Original Gibbs Capital game preset for any new Carrey reaction is `avocado_v2:goofy_clown`. Ue's earlier `avocado_v2:vdc_11866` is historical only; do not use it for new reactions. Silence is preferred. Preserve approved prior footage. See [verified voice sample register](storyboards/continuity/voice-baseline.json).
 - Music/SFX: playful orchestral cartoon score, coin clatter, chicken squawks, slide whistle, boing, splash, dramatic sting on gate locks. Chant hook: "Seven gates, seven keys — one wrong, no farm, please!"
 
 ## Episode structure (every episode)
