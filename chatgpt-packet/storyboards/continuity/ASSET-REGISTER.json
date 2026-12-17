@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "calibration required",
+  "status": "3 original reference hashes and 5 voice sample hashes verified; provisional 2D measurements present; production approval pending proof review",
   "reference_assets": [
     {
       "id": "CARREY-v1",
@@ -15,7 +15,82 @@
         "shoulder_width_ratio": null,
         "limb_ratios": null,
         "neutral_color_swatches": null,
-        "approved_turnaround_ids": []
+        "approved_turnaround_ids": [],
+        "image_plane_reference": {
+          "source": "carrey-reference.webp",
+          "source_git_sha": "45de57e47580fe4f98ff5b4bb8cbbc1b2bfc3dce",
+          "dimensions": [
+            2048,
+            1152
+          ],
+          "approx_sample_srgb": {
+            "shirt_red": "#711e18",
+            "shirt_dark": "#882c27",
+            "undershirt": "#eae2db",
+            "jeans": "#1f3f53",
+            "hair": "#1e0802",
+            "skin": "#fcc8a2",
+            "iris": "#345671"
+          },
+          "image_plane_ratios": {
+            "head_including_hair_height_over_standing_height": 0.419,
+            "eye_center_spacing_over_height": 0.093,
+            "hair_width_over_height": 0.431,
+            "shoulder_width_over_height": 0.221,
+            "hip_y_over_height_from_floor": 0.309
+          }
+        },
+        "plates": {
+          "front": [
+            90,
+            0,
+            265,
+            360
+          ],
+          "running_profile": [
+            370,
+            0,
+            703,
+            360
+          ],
+          "back": [
+            817,
+            0,
+            980,
+            360
+          ],
+          "happy": [
+            0,
+            350,
+            250,
+            619
+          ],
+          "sad_cloud": [
+            263,
+            323,
+            440,
+            619
+          ],
+          "angry": [
+            438,
+            403,
+            682,
+            619
+          ],
+          "hopeful": [
+            680,
+            335,
+            865,
+            619
+          ],
+          "glee": [
+            864,
+            352,
+            1100,
+            619
+          ]
+        },
+        "provisional_calibration_id": "GC-CAL-20261216-REFS-v1"
       }
     },
     {
@@ -31,7 +106,75 @@
         "shoulder_width_ratio": null,
         "limb_ratios": null,
         "neutral_color_swatches": null,
-        "approved_turnaround_ids": []
+        "approved_turnaround_ids": [],
+        "image_plane_reference": {
+          "source": "warren-reference.webp",
+          "source_git_sha": "dc65eca33542a0af72f61c31fb7de2497f870ba1",
+          "dimensions": [
+            2048,
+            1152
+          ],
+          "approx_sample_srgb": {
+            "shirt_blue": "#596a74",
+            "overall_denim": "#4f5756",
+            "hair": "#ac9a8c",
+            "skin": "#f8b68a",
+            "boot": "#975c34",
+            "mug": "#f1d5af"
+          },
+          "image_plane_ratios": {
+            "head_including_hair_height_over_standing_height": 0.285,
+            "eye_center_spacing_over_height": 0.073,
+            "hair_width_over_height": 0.211,
+            "shoulder_width_over_height": 0.265,
+            "hip_y_over_height_from_floor": 0.392
+          }
+        },
+        "plates": {
+          "front": [
+            64,
+            0,
+            232,
+            374
+          ],
+          "walking_profile": [
+            324,
+            0,
+            518,
+            372
+          ],
+          "back": [
+            599,
+            0,
+            766,
+            374
+          ],
+          "three_quarter": [
+            855,
+            0,
+            1036,
+            376
+          ],
+          "warm_smile": [
+            108,
+            360,
+            333,
+            619
+          ],
+          "deadpan": [
+            413,
+            358,
+            667,
+            619
+          ],
+          "coffee_sip": [
+            789,
+            366,
+            1021,
+            619
+          ]
+        },
+        "provisional_calibration_id": "GC-CAL-20261216-REFS-v1"
       }
     },
     {
@@ -45,7 +188,62 @@
         "hinge_side": null,
         "landmarks": null,
         "prop_dimensions": null,
-        "neutral_color_swatches": null
+        "neutral_color_swatches": null,
+        "image_plane_reference": {
+          "source": "gate-setting-reference.webp",
+          "source_git_sha": "f98a5be0ec929735980cde30e39bbffe0ec6ba85",
+          "dimensions": [
+            2048,
+            1152
+          ],
+          "approx_sample_srgb": {
+            "gate_wood": "#60371c",
+            "lock_brass": "#815027",
+            "road": "#e48e45",
+            "barn_red": "#5c251a",
+            "grass": "#554619"
+          },
+          "image_plane_ratios": {
+            "gate_leaf_height_over_width": 0.261,
+            "lock_count": 7,
+            "lock_centers_x_relative_to_leaf_width": [
+              0.233,
+              0.326,
+              0.421,
+              0.516,
+              0.609,
+              0.704,
+              0.797
+            ]
+          }
+        },
+        "plates": {
+          "full": [
+            0,
+            0,
+            1100,
+            619
+          ],
+          "closed_gate": [
+            221,
+            218,
+            852,
+            394
+          ],
+          "locks": [
+            395,
+            286,
+            706,
+            357
+          ],
+          "farm_buildings": [
+            286,
+            111,
+            765,
+            243
+          ]
+        },
+        "provisional_calibration_id": "GC-CAL-20261216-REFS-v1"
       }
     },
     {
@@ -64,14 +262,56 @@
       "id": "WARREN-VOICE-v1",
       "preset": "avocado_v2:vdc_22255",
       "approved_audio_reference_id": null,
-      "notes": "original game voice; older, natural nasal warmth, clean and dry"
+      "notes": "original game voice; older, natural nasal warmth, clean and dry",
+      "reference_sample_ids": [
+        "GC-VOICE-warren-hint-lemonade",
+        "GC-VOICE-warren-intro"
+      ],
+      "source_samples": [
+        {
+          "id": "GC-VOICE-warren-hint-lemonade",
+          "path": "warren-hint-lemonade.mp3",
+          "git_blob_sha": "96d272e114650b7d6b4b6e652d5015b300297675"
+        },
+        {
+          "id": "GC-VOICE-warren-intro",
+          "path": "audio/arcade/warren-intro.mp3",
+          "git_blob_sha": "d1dca9be4960c06e4f6a3dab6309b04cea1b3d51"
+        }
+      ],
+      "listening_qc": "pending; technically measured source samples, no new audio generated"
     },
     {
       "id": "CARREY-VOICE-v1",
       "preset": "avocado_v2:goofy_clown",
       "approved_audio_reference_id": null,
-      "notes": "original game voice; selective vocal reactions"
+      "notes": "original game voice; selective vocal reactions",
+      "reference_sample_ids": [
+        "GC-VOICE-carrey-mania1",
+        "GC-VOICE-carrey-nervous1",
+        "GC-VOICE-carrey-hype-reaction"
+      ],
+      "source_samples": [
+        {
+          "id": "GC-VOICE-carrey-mania1",
+          "path": "carrey-mania1.mp3",
+          "git_blob_sha": "42cd88a41c2a84b7f5ebdb63c992ef8675024d7c"
+        },
+        {
+          "id": "GC-VOICE-carrey-nervous1",
+          "path": "carrey-nervous1.mp3",
+          "git_blob_sha": "af0ea61c8d643960c36c251e88028cb0ea9c5417"
+        },
+        {
+          "id": "GC-VOICE-carrey-hype-reaction",
+          "path": "audio/arcade/carrey-hype-reaction.mp3",
+          "git_blob_sha": "01801efef4679fca4ff8205b6c3f4b33271b3d39"
+        }
+      ],
+      "listening_qc": "pending; technically measured source samples, no new audio generated"
     }
   ],
-  "notes": "Pinned Git blob hashes are verified; exact dimensions, color samples, turnaround IDs and voice audio IDs must be calibrated before approval. Null means unknown, not zero or accepted."
+  "notes": "Reference image and voice blob hashes verified, and approximate image-plane ratios measured; null values remain unknown, not zero. Do not replace true approved 3D dimensions or listening approval with these provisional measurements.",
+  "calibration_report": "reference_calibration.json",
+  "measurement_report": "measurement-report.json"
 }
