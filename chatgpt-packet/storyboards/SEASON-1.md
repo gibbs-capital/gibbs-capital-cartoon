@@ -1,8 +1,15 @@
 # Gibbs Capital — Season 1 storyboard
-Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target per episode. Use the canonical Carrey, Warren and gate reference sheets and the 33-second approved video in ../. Each numbered beat is approximately 30 seconds; within it cut on action, reaction, payoff, and hold for laughs (2–4 shots). No logo at start. Gibblet drives choices; Carrey is silent and never teaches. Warren's quoted lines are proposed unless identified as approved. All money examples are fictional and simplified. See MASTER.md for generation rules. 
+Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target per episode. Use the canonical Carrey, Warren and gate reference sheets and the 33-second approved video in ../. Each numbered beat is approximately 30 seconds; within it cut on action, reaction, payoff, and hold for laughs (2–4 shots). No logo at start. Gibblet drives choices; Carrey is mostly silent/physical and never teaches; any spoken or audible character reaction uses his original Gibbs Capital voice. Warren's quoted lines are proposed unless identified as approved. All money examples are fictional and simplified. See MASTER.md for generation rules. 
 
 ## 01 — 7 Gates. One Wrong = NO FARM
 **Lesson:** Evaluate the business before owning it; no single attractive feature replaces the complete checklist.
+
+**Required cause-and-effect teaching beat (2:03–2:33 bridge):** Carrey rushes across without checking the bridge and needs the safety net; Gibblet inspects the safe bridge before crossing.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey left himself no room for a mistake, son. A margin of safety means leaving a cushion between what you think something is worth and what you pay.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 **Continuity:** Preserve the approved 33-second opening and existing Gate 1–6 assembly through 2:03. Do not regenerate or invent the six gate criteria; check the actual existing footage. Exactly seven locks. Muse's remaining-scene instructions take priority.
 - 0:00–2:03 — Existing cut, unchanged: coin-sack collision opening, existing gates and Warren's dialogue; keep approved music/visuals. Locate the last frame and maintain costume, direction, lighting, and lock count.
 - 2:03–2:33 — Gate 7: crane down to rope bridge above exaggerated cliff; Carrey seizes shortcut, dangles, lands safely in net with elastic boing. Show $100 estimated value → $60 example price beside the strong bridge; seventh padlock opens, gate swings wide. Warren (approved wording): “Leave room to be wrong, son.”
@@ -15,6 +22,13 @@ Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target
 
 ## 02 — Don't Buy the Grapes! (Circle of Competence)
 **Lesson:** Understand how a business earns money, its costs and risks before estimating its value. Walking away is an acceptable outcome.
+
+**Required cause-and-effect teaching beat (1:30–2:30 vineyard):** Carrey treats grapes like corn without knowing how they're grown or sold; wasted fruit and surprise costs expose his mistake. Gibblet learns the business first.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey thought growing grapes was just like growing corn. If we don't understand how a business makes money and what could go wrong, we can't judge it properly.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Pay off grape-vine cliffhanger: Carrey upside down, grapes raining into his open mouth; reverse dolly to Gibblet and an enormous vineyard FOR SALE sign. Question implied: can he run it?
 2. 0:30 — Gibblet knows corn; a corn basket fills easily, tractor hums. Seller offers glittering grape bunch. Carrey polishes one like a royal jewel.
 3. 1:00 — Vineyard tour; rapid inserts of pruning, trellises and irrigation. Gibblet tries a corn tool on vine; it drapes around him like a scarf. No destruction or unsafe tools.
@@ -29,6 +43,13 @@ Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target
 
 ## 03 — He Bought the WHOLE Farm?! (Buy the Whole Farm)
 **Lesson:** A share is proportional ownership in a business, not guaranteed cash or control.
+
+**Required cause-and-effect teaching beat (1:00–2:30 pie and pump):** Gibblet expects his slice to represent a physical field or immediate cash; the whole farm needs the pump. He follows his token to the whole business.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “A share is a small piece of the whole business, son, not a piece of its land. Profit belongs to the business and may be saved or reinvested instead of paid out.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — A pie slice lands in front of Gibblet and transforms into a tiny farm, complete with miniature cow moo. He gasps.
 2. 0:30 — Gibblet wants a farm but can only afford a piece; Warren sets a whole apple pie on picnic table; chicken eyes it.
 3. 1:00 — Cut pie into ten equal slices; Gibblet takes one. Overhead match cut to ten ownership tokens, one his. The chicken sneaks a crumb.
@@ -43,6 +64,13 @@ Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target
 
 ## 04 — The Price Is LYING (Harvest Is Earnings)
 **Lesson:** Sales and profit are different; price movements are distinct from a company's actual financial performance.
+
+**Required cause-and-effect teaching beat (1:30–2:30 profit jars):** Gibblet follows the loudest price and biggest basket, but the cost chute leaves less profit. Recompare the jars.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “The bigger harvest brought in more sales, but it also cost more to grow. Earnings are what's left after expenses, and a price tag doesn't tell you how much was earned.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Auction caller waves a $500 sign while a single tiny corn cob falls into a huge basket. Gibblet stares, chicken faints.
 2. 0:30 — Two neighboring fields; prices shout from fence, while farmers quietly tend soil. Gibblet follows loud seller, trips over hay (soft landing).
 3. 1:00 — Harvest A sells $100, costs $70, profit $30. Coins flow through sale and expense chutes into remaining jar; one chicken rides a rolling coin.
@@ -57,6 +85,13 @@ Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target
 
 ## 05 — Busy All Day... $0?! (Lemonade Stand)
 **Lesson:** Revenue minus expenses equals profit; sales alone do not prove a good business.
+
+**Required cause-and-effect teaching beat (1:30–2:30 empty cash box):** Carrey serves everyone and spends every dollar earned on supplies; he repeats the plan with less waste.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey sold forty dollars' worth of lemonade and spent forty dollars getting it ready. Money coming in is revenue; what's left after expenses is profit. This time there's nothing left.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Cash box slams open: empty, one cobweb. Behind it, Carrey wears six aprons and serves a huge line at frantic pace.
 2. 0:30 — Rewind to Gibblet's lemonade plan: 20 cups at $2 each; excitement, Carrey squeezes lemons with windmill arms.
 3. 1:00 — Twenty customers pay $40 in total; coins pour into box. Lemon juice erupts from overfilled pitcher, Carrey wears its lid as a helmet.
@@ -71,6 +106,13 @@ Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target
 
 ## 06 — The Drought Is Coming (Cash in the Barn)
 **Lesson:** Cash reserves and manageable obligations help a business survive interruptions; reserves do not guarantee survival.
+
+**Required cause-and-effect teaching beat (1:30–2:30 dry barn):** Carrey spent the reserve on a horn, so has no cash to cover the drought bill; Gibblet builds a reserve.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “The rain stopped, but the bills didn't. Carrey spent the money he could have saved for trouble; a reserve gives a business time to get through a rough patch.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Tiny rain cloud races after Carrey while the landscape is bone dry; he dives into barn, squeaky door shut.
 2. 0:30 — Two similar farms; A keeps $30 emergency cash, B spends all spare cash on shiny decorative tractor horn. Horn honks at a goat.
 3. 1:00 — Summer arrives; soil cracks, water costs rise. Gibblet discovers each farm must pay $10 for necessary expenses.
@@ -85,6 +127,13 @@ Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target
 
 ## 07 — He Borrowed EVERYTHING (Borrowed Seeds)
 **Lesson:** Borrowing may expand productive activity, but repayment is owed even when outcomes disappoint; excessive debt increases risk.
+
+**Required cause-and-effect teaching beat (1:30–2:30 debt):** Carrey grabs more seeds than he can repay if harvest disappoints; same $11 bill in both seasons.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Borrowed seeds might grow a bigger crop, but the loan still has to be repaid when the crop is small. That's why debt can make a good year better and a bad year harder.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Seed sacks avalanche from wagon; only Carrey’s boots stick out. Rack focus to Gibblet and loan note.
 2. 0:30 — Gibblet can plant one bed with $10 of his own money; merchant offers $10 loan with $1 interest, total repayment $11.
 3. 1:00 — Carrey grabs five imaginary sacks at once, wobbles under mountain; Gibblet carefully chooses a small example.
@@ -99,6 +148,13 @@ Draft for Caleb/Muse review. 16:9, feature-film-quality stylized 3D, 5:00 target
 
 ## 08 — HYPE vs REAL (Honest Farmhands)
 **Lesson:** Compare a manager's specific promises with later results, examine honesty and execution over time.
+
+**Required cause-and-effect teaching beat (1:30–2:30 report cards):** Carrey believes the grand promise before checking baskets; comparing the harvest reveals the missing results.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey trusted the promise instead of the results. Check what the manager said would happen against what actually happened, and whether they were honest about the difference.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Giant HYPE balloon pops just above Carrey, his hair flattens then springs up. Gibblet holds farmer report card.
 2. 0:30 — Two farmhands pitch plans: one realistic 10 baskets, one boasts 30 without evidence. Carrey waves a 30 flag too big to hold.
 3. 1:00 — Show both farms at work; realistic farmer records inputs and repairs; boastful manager polishes enormous sign instead of tending rows.
