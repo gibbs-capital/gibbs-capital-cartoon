@@ -1,0 +1,15 @@
+# Zero-additional-cost production rule — Caleb approved
+Hard budget: $0 additional spend. No paid model credits, no new subscriptions, no paid trials requiring payment details, no paid GPU/cloud/renders, no paid GitHub Actions or storage upgrades. Use local/open-source tools and existing authorized assets only. Do not spend Muse or Runway credits unless Caleb separately and explicitly authorizes a known free allowance with no overage. Do not enable auto-recharge or exceed any included quotas. Stop and ask if a step cannot be performed without additional expense. Local compute/electricity still uses existing resources; do not buy equipment.
+
+## First phase: establish the free production pipeline
+1. Preserve the approved proof; use its actual original character designs, voice samples and familiar farm set as the references. No new paid generations or substitutions.
+2. Calibrate the visual/model sheets, scale ratios, set geography, prop geometry and original voice stems from available material; note unknowns rather than inventing measurements.
+3. Free local Blender: block the staging and build original reusable models/rigs only after approved designs and measurements are available. Reuse the same character/prop/set assets. Begin with a low-resolution, short pilot; no promise of feature-quality render or existing finished rigs. Keep the approved films unchanged.
+4. Use existing open-source shot ledger and local Python/FFmpeg tools for review. A new local evidence generator, [free_media_qa.py](free_media_qa.py), creates first/middle/near-end frame samples, side-by-side contact sheet, video metadata, SHA-256, loudness/peak measurements and unmodified extracted audio for listening. It requests no network services and doesn't normalize the source. Run locally with Python 3.11+, FFmpeg and FFprobe installed:
+   `python free_media_qa.py path/to/shot.mp4 path/to/new-review-folder`
+   Output directory must not exist, preventing overwrites. Run with individual shots for meaningful results. Human reviewer verifies full motion, voice identity, timing and static/haze; samples and meters are evidence, not proof of 90% acceptance or an automatic pass. Run validate_ledger.py separately.
+5. If appropriate, use locally hosted Kitsu or the existing GitHub ledger for production management; no hosted subscription. Use optional VBench only if compatible local resources are available without purchase. No cloud compute or paid evaluation.
+6. Compare first-pass yield and actual labor/compute constraints on zero-cost pilot shots. Only expand to all lessons when quality and workflow qualify. Full production is not yet verified possible at this budget.
+
+## Tests completed in this handoff
+Free media evidence script tested locally with a fabricated 3-second 24 fps clip and test tone, not Caleb's approved footage. It successfully produced 3 PNG samples, combined contact sheet, audio review WAV and JSON measurements. This establishes tool operation, not the quality of Muse's animation or voices. Keep large review media outside Git where needed to avoid storage/bandwidth costs.
