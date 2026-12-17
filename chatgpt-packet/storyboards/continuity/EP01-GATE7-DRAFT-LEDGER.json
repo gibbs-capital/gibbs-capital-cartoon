@@ -1,0 +1,1271 @@
+{
+  "episode": "EP01",
+  "status": "draft only; blocked on prior footage and final design/voice review",
+  "previous_scene_endpoint": null,
+  "shots": [
+    {
+      "id": "EP01-G07-S010",
+      "revision": 1,
+      "status": "draft",
+      "cut_type": "scene_start",
+      "previous_approved_shot": null,
+      "refs": [
+        "CARREY-v1",
+        "WARREN-v1",
+        "FARM-GATE-v1",
+        "STYLE-PROOF-v1"
+      ],
+      "start_reference_id": null,
+      "frames": {
+        "first": null,
+        "middle": null,
+        "last": null
+      },
+      "source": {
+        "model": null,
+        "prompt_id": null,
+        "settings": null,
+        "clip_id": null
+      },
+      "state_in": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1",
+            "WARREN-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Establish rope bridge and safe alternative; compare anchor to final approved frame at 2:03."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "state_out": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1",
+            "WARREN-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Carrey approaches shortcut; Warren observes."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "planned_state_changes": [
+        {
+          "action": "Establish rope bridge and safe alternative; compare anchor to final approved frame at 2:03.",
+          "endpoint": "Carrey approaches shortcut; Warren observes.",
+          "must_be_confirmed_on_approved_source": true
+        }
+      ],
+      "camera": {
+        "size": "Wide crane-down, establish axis",
+        "angle": null,
+        "lens": null,
+        "movement": null,
+        "axis": null
+      },
+      "audio": {
+        "dialogue": [],
+        "music_cue": "Match existing approved score if available; no paid generation; avoid masking dialogue",
+        "sfx_cue": "local licensed/created effects only; gate/net/footsteps as appropriate",
+        "room_tone": null,
+        "clean_dialogue_stem_id": null,
+        "mix_report_id": null
+      },
+      "lesson": {
+        "cause": "Establish rope bridge and safe alternative; compare anchor to final approved frame at 2:03.",
+        "consequence": "Carrey dangles over the bridge",
+        "explanation": "Warren teaches leaving room to be wrong; use the approved $100 to $60 example in the appropriate shot",
+        "payoff": "Carrey approaches shortcut; Warren observes."
+      },
+      "review": {
+        "reviewer": null,
+        "date": null,
+        "checks": {
+          "identity": {
+            "result": "pending",
+            "evidence": null
+          },
+          "proportions": {
+            "result": "pending",
+            "evidence": null
+          },
+          "wardrobe": {
+            "result": "pending",
+            "evidence": null
+          },
+          "props": {
+            "result": "pending",
+            "evidence": null
+          },
+          "geography": {
+            "result": "pending",
+            "evidence": null
+          },
+          "camera_light": {
+            "result": "pending",
+            "evidence": null
+          },
+          "action_endpoint": {
+            "result": "pending",
+            "evidence": null
+          },
+          "voice": {
+            "result": "pending",
+            "evidence": null
+          },
+          "clean_audio": {
+            "result": "pending",
+            "evidence": null
+          },
+          "lesson": {
+            "result": "pending",
+            "evidence": null
+          }
+        },
+        "contact_sheet_id": null,
+        "first_pass": null
+      },
+      "calibration_report_id": null,
+      "timecode_s": [
+        123,
+        128
+      ],
+      "draft_note": "Not approved, not rendered. Actual final frame of Gate 6, bridge/set, character positions, light and prior locks must be provided. The locked clip ending at 2:03 is unchanged. Timing can be adjusted after voice stems.",
+      "reference_calibration_candidate": "GC-CAL-20261216-REFS-v1"
+    },
+    {
+      "id": "EP01-G07-S020",
+      "revision": 1,
+      "status": "draft",
+      "cut_type": "cut",
+      "previous_approved_shot": "EP01-G07-S010@1",
+      "refs": [
+        "CARREY-v1",
+        "WARREN-v1",
+        "FARM-GATE-v1",
+        "STYLE-PROOF-v1"
+      ],
+      "start_reference_id": null,
+      "frames": {
+        "first": null,
+        "middle": null,
+        "last": null
+      },
+      "source": {
+        "model": null,
+        "prompt_id": null,
+        "settings": null,
+        "clip_id": null
+      },
+      "state_in": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Carrey rushes onto shortcut without checking."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "state_out": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "First foot plants, weak crossing gives way; no injury."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "planned_state_changes": [
+        {
+          "action": "Carrey rushes onto shortcut without checking.",
+          "endpoint": "First foot plants, weak crossing gives way; no injury.",
+          "must_be_confirmed_on_approved_source": true
+        }
+      ],
+      "camera": {
+        "size": "Medium tracking, maintain screen direction",
+        "angle": null,
+        "lens": null,
+        "movement": null,
+        "axis": null
+      },
+      "audio": {
+        "dialogue": [],
+        "music_cue": "Match existing approved score if available; no paid generation; avoid masking dialogue",
+        "sfx_cue": "local licensed/created effects only; gate/net/footsteps as appropriate",
+        "room_tone": null,
+        "clean_dialogue_stem_id": null,
+        "mix_report_id": null
+      },
+      "lesson": {
+        "cause": "Carrey rushes onto shortcut without checking.",
+        "consequence": "Carrey dangles over the bridge",
+        "explanation": "Warren teaches leaving room to be wrong; use the approved $100 to $60 example in the appropriate shot",
+        "payoff": "First foot plants, weak crossing gives way; no injury."
+      },
+      "review": {
+        "reviewer": null,
+        "date": null,
+        "checks": {
+          "identity": {
+            "result": "pending",
+            "evidence": null
+          },
+          "proportions": {
+            "result": "pending",
+            "evidence": null
+          },
+          "wardrobe": {
+            "result": "pending",
+            "evidence": null
+          },
+          "props": {
+            "result": "pending",
+            "evidence": null
+          },
+          "geography": {
+            "result": "pending",
+            "evidence": null
+          },
+          "camera_light": {
+            "result": "pending",
+            "evidence": null
+          },
+          "action_endpoint": {
+            "result": "pending",
+            "evidence": null
+          },
+          "voice": {
+            "result": "pending",
+            "evidence": null
+          },
+          "clean_audio": {
+            "result": "pending",
+            "evidence": null
+          },
+          "lesson": {
+            "result": "pending",
+            "evidence": null
+          }
+        },
+        "contact_sheet_id": null,
+        "first_pass": null
+      },
+      "calibration_report_id": null,
+      "timecode_s": [
+        128,
+        132
+      ],
+      "draft_note": "Not approved, not rendered. Actual final frame of Gate 6, bridge/set, character positions, light and prior locks must be provided. The locked clip ending at 2:03 is unchanged. Timing can be adjusted after voice stems.",
+      "reference_calibration_candidate": "GC-CAL-20261216-REFS-v1"
+    },
+    {
+      "id": "EP01-G07-S030",
+      "revision": 1,
+      "status": "draft",
+      "cut_type": "cut",
+      "previous_approved_shot": "EP01-G07-S020@1",
+      "refs": [
+        "CARREY-v1",
+        "WARREN-v1",
+        "FARM-GATE-v1",
+        "STYLE-PROOF-v1"
+      ],
+      "start_reference_id": null,
+      "frames": {
+        "first": null,
+        "middle": null,
+        "last": null
+      },
+      "source": {
+        "model": null,
+        "prompt_id": null,
+        "settings": null,
+        "clip_id": null
+      },
+      "state_in": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Carrey dangles; panic, elastic reaction."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "state_out": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Hold safe comic staging; safety net visible."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "planned_state_changes": [
+        {
+          "action": "Carrey dangles; panic, elastic reaction.",
+          "endpoint": "Hold safe comic staging; safety net visible.",
+          "must_be_confirmed_on_approved_source": true
+        }
+      ],
+      "camera": {
+        "size": "Reaction close-up/medium, match grip and eyeline",
+        "angle": null,
+        "lens": null,
+        "movement": null,
+        "axis": null
+      },
+      "audio": {
+        "dialogue": [],
+        "music_cue": "Match existing approved score if available; no paid generation; avoid masking dialogue",
+        "sfx_cue": "local licensed/created effects only; gate/net/footsteps as appropriate",
+        "room_tone": null,
+        "clean_dialogue_stem_id": null,
+        "mix_report_id": null
+      },
+      "lesson": {
+        "cause": "Carrey dangles; panic, elastic reaction.",
+        "consequence": "Carrey dangles over the bridge",
+        "explanation": "Warren teaches leaving room to be wrong; use the approved $100 to $60 example in the appropriate shot",
+        "payoff": "Hold safe comic staging; safety net visible."
+      },
+      "review": {
+        "reviewer": null,
+        "date": null,
+        "checks": {
+          "identity": {
+            "result": "pending",
+            "evidence": null
+          },
+          "proportions": {
+            "result": "pending",
+            "evidence": null
+          },
+          "wardrobe": {
+            "result": "pending",
+            "evidence": null
+          },
+          "props": {
+            "result": "pending",
+            "evidence": null
+          },
+          "geography": {
+            "result": "pending",
+            "evidence": null
+          },
+          "camera_light": {
+            "result": "pending",
+            "evidence": null
+          },
+          "action_endpoint": {
+            "result": "pending",
+            "evidence": null
+          },
+          "voice": {
+            "result": "pending",
+            "evidence": null
+          },
+          "clean_audio": {
+            "result": "pending",
+            "evidence": null
+          },
+          "lesson": {
+            "result": "pending",
+            "evidence": null
+          }
+        },
+        "contact_sheet_id": null,
+        "first_pass": null
+      },
+      "calibration_report_id": null,
+      "timecode_s": [
+        132,
+        136
+      ],
+      "draft_note": "Not approved, not rendered. Actual final frame of Gate 6, bridge/set, character positions, light and prior locks must be provided. The locked clip ending at 2:03 is unchanged. Timing can be adjusted after voice stems.",
+      "reference_calibration_candidate": "GC-CAL-20261216-REFS-v1"
+    },
+    {
+      "id": "EP01-G07-S040",
+      "revision": 1,
+      "status": "draft",
+      "cut_type": "cut",
+      "previous_approved_shot": "EP01-G07-S030@1",
+      "refs": [
+        "CARREY-v1",
+        "WARREN-v1",
+        "FARM-GATE-v1",
+        "STYLE-PROOF-v1"
+      ],
+      "start_reference_id": null,
+      "frames": {
+        "first": null,
+        "middle": null,
+        "last": null
+      },
+      "source": {
+        "model": null,
+        "prompt_id": null,
+        "settings": null,
+        "clip_id": null
+      },
+      "state_in": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Net catches Carrey with elastic bounce."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "state_out": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Land safely, reset pose, show why shortcut failed."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "planned_state_changes": [
+        {
+          "action": "Net catches Carrey with elastic bounce.",
+          "endpoint": "Land safely, reset pose, show why shortcut failed.",
+          "must_be_confirmed_on_approved_source": true
+        }
+      ],
+      "camera": {
+        "size": "Wide/medium matched action",
+        "angle": null,
+        "lens": null,
+        "movement": null,
+        "axis": null
+      },
+      "audio": {
+        "dialogue": [
+          {
+            "speaker": "Warren",
+            "voice_preset": "avocado_v2:vdc_22255",
+            "line": "Carrey left himself no room for a mistake, son.",
+            "take_id": null,
+            "voice_reference_id": "GC-VOICE-warren-hint-lemonade",
+            "delivery": "older, dry, slightly nasal, natural warmth; clear; no robotic haze",
+            "start_end_time": null,
+            "pronunciation_notes": null,
+            "lip_sync_evidence": null
+          }
+        ],
+        "music_cue": "Match existing approved score if available; no paid generation; avoid masking dialogue",
+        "sfx_cue": "local licensed/created effects only; gate/net/footsteps as appropriate",
+        "room_tone": null,
+        "clean_dialogue_stem_id": null,
+        "mix_report_id": null
+      },
+      "lesson": {
+        "cause": "Net catches Carrey with elastic bounce.",
+        "consequence": "Carrey dangles over the bridge",
+        "explanation": "Warren teaches leaving room to be wrong; use the approved $100 to $60 example in the appropriate shot",
+        "payoff": "Land safely, reset pose, show why shortcut failed."
+      },
+      "review": {
+        "reviewer": null,
+        "date": null,
+        "checks": {
+          "identity": {
+            "result": "pending",
+            "evidence": null
+          },
+          "proportions": {
+            "result": "pending",
+            "evidence": null
+          },
+          "wardrobe": {
+            "result": "pending",
+            "evidence": null
+          },
+          "props": {
+            "result": "pending",
+            "evidence": null
+          },
+          "geography": {
+            "result": "pending",
+            "evidence": null
+          },
+          "camera_light": {
+            "result": "pending",
+            "evidence": null
+          },
+          "action_endpoint": {
+            "result": "pending",
+            "evidence": null
+          },
+          "voice": {
+            "result": "pending",
+            "evidence": null
+          },
+          "clean_audio": {
+            "result": "pending",
+            "evidence": null
+          },
+          "lesson": {
+            "result": "pending",
+            "evidence": null
+          }
+        },
+        "contact_sheet_id": null,
+        "first_pass": null
+      },
+      "calibration_report_id": null,
+      "timecode_s": [
+        136,
+        140
+      ],
+      "draft_note": "Not approved, not rendered. Actual final frame of Gate 6, bridge/set, character positions, light and prior locks must be provided. The locked clip ending at 2:03 is unchanged. Timing can be adjusted after voice stems.",
+      "reference_calibration_candidate": "GC-CAL-20261216-REFS-v1"
+    },
+    {
+      "id": "EP01-G07-S050",
+      "revision": 1,
+      "status": "draft",
+      "cut_type": "cut",
+      "previous_approved_shot": "EP01-G07-S040@1",
+      "refs": [
+        "CARREY-v1",
+        "WARREN-v1",
+        "FARM-GATE-v1",
+        "STYLE-PROOF-v1"
+      ],
+      "start_reference_id": null,
+      "frames": {
+        "first": null,
+        "middle": null,
+        "last": null
+      },
+      "source": {
+        "model": null,
+        "prompt_id": null,
+        "settings": null,
+        "clip_id": null
+      },
+      "state_in": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1",
+            "WARREN-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Compare strong safe bridge and fictional $100 estimated value versus $60 example price."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "state_out": {
+        "character": {
+          "visible_asset_ids": [
+            "CARREY-v1",
+            "WARREN-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Gibblet inspects if approved reference is available; otherwise pause before deciding substitution."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "planned_state_changes": [
+        {
+          "action": "Compare strong safe bridge and fictional $100 estimated value versus $60 example price.",
+          "endpoint": "Gibblet inspects if approved reference is available; otherwise pause before deciding substitution.",
+          "must_be_confirmed_on_approved_source": true
+        }
+      ],
+      "camera": {
+        "size": "Two-shot plus insert on signs",
+        "angle": null,
+        "lens": null,
+        "movement": null,
+        "axis": null
+      },
+      "audio": {
+        "dialogue": [
+          {
+            "speaker": "Warren",
+            "voice_preset": "avocado_v2:vdc_22255",
+            "line": "A margin of safety means leaving a cushion between what you think something is worth and what you pay.",
+            "take_id": null,
+            "voice_reference_id": "GC-VOICE-warren-hint-lemonade",
+            "delivery": "older, dry, slightly nasal, natural warmth; clear; no robotic haze",
+            "start_end_time": null,
+            "pronunciation_notes": null,
+            "lip_sync_evidence": null
+          }
+        ],
+        "music_cue": "Match existing approved score if available; no paid generation; avoid masking dialogue",
+        "sfx_cue": "local licensed/created effects only; gate/net/footsteps as appropriate",
+        "room_tone": null,
+        "clean_dialogue_stem_id": null,
+        "mix_report_id": null
+      },
+      "lesson": {
+        "cause": "Compare strong safe bridge and fictional $100 estimated value versus $60 example price.",
+        "consequence": "Carrey dangles over the bridge",
+        "explanation": "Warren teaches leaving room to be wrong; use the approved $100 to $60 example in the appropriate shot",
+        "payoff": "Gibblet inspects if approved reference is available; otherwise pause before deciding substitution."
+      },
+      "review": {
+        "reviewer": null,
+        "date": null,
+        "checks": {
+          "identity": {
+            "result": "pending",
+            "evidence": null
+          },
+          "proportions": {
+            "result": "pending",
+            "evidence": null
+          },
+          "wardrobe": {
+            "result": "pending",
+            "evidence": null
+          },
+          "props": {
+            "result": "pending",
+            "evidence": null
+          },
+          "geography": {
+            "result": "pending",
+            "evidence": null
+          },
+          "camera_light": {
+            "result": "pending",
+            "evidence": null
+          },
+          "action_endpoint": {
+            "result": "pending",
+            "evidence": null
+          },
+          "voice": {
+            "result": "pending",
+            "evidence": null
+          },
+          "clean_audio": {
+            "result": "pending",
+            "evidence": null
+          },
+          "lesson": {
+            "result": "pending",
+            "evidence": null
+          }
+        },
+        "contact_sheet_id": null,
+        "first_pass": null
+      },
+      "calibration_report_id": null,
+      "timecode_s": [
+        140,
+        149
+      ],
+      "draft_note": "Not approved, not rendered. Actual final frame of Gate 6, bridge/set, character positions, light and prior locks must be provided. The locked clip ending at 2:03 is unchanged. Timing can be adjusted after voice stems.",
+      "reference_calibration_candidate": "GC-CAL-20261216-REFS-v1"
+    },
+    {
+      "id": "EP01-G07-S060",
+      "revision": 1,
+      "status": "draft",
+      "cut_type": "cut",
+      "previous_approved_shot": "EP01-G07-S050@1",
+      "refs": [
+        "CARREY-v1",
+        "WARREN-v1",
+        "FARM-GATE-v1",
+        "STYLE-PROOF-v1"
+      ],
+      "start_reference_id": null,
+      "frames": {
+        "first": null,
+        "middle": null,
+        "last": null
+      },
+      "source": {
+        "model": null,
+        "prompt_id": null,
+        "settings": null,
+        "clip_id": null
+      },
+      "state_in": {
+        "character": {
+          "visible_asset_ids": [
+            "FARM-GATE-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Seventh lock opens and gate swings wide; preserve seven-lock design."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "state_out": {
+        "character": {
+          "visible_asset_ids": [
+            "FARM-GATE-v1"
+          ],
+          "face_hair_eye_identity": "Use exact approved plates; no generated identity changes",
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": "GC-CAL-20261216-REFS-v1 (provisional image-plane, pending verification against footage)",
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": "CARREY-v1/WARREN-v1 canon if visible",
+          "color_material_texture": "Reference sheet; no arbitrary changes",
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": "Exactly 7 individually tracked locks when gate visible; do not assume their prior state. Bridge, net & signage pending geometry verification.",
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": "FARM-GATE-v1 image-plane; bridge map pending",
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": "Move through gate; exact prior six lock states must be confirmed."
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
+      },
+      "planned_state_changes": [
+        {
+          "action": "Seventh lock opens and gate swings wide; preserve seven-lock design.",
+          "endpoint": "Move through gate; exact prior six lock states must be confirmed.",
+          "must_be_confirmed_on_approved_source": true
+        }
+      ],
+      "camera": {
+        "size": "Gate close-up to wide reveal",
+        "angle": null,
+        "lens": null,
+        "movement": null,
+        "axis": null
+      },
+      "audio": {
+        "dialogue": [
+          {
+            "speaker": "Warren",
+            "voice_preset": "avocado_v2:vdc_22255",
+            "line": "Leave room to be wrong, son.",
+            "take_id": null,
+            "voice_reference_id": "GC-VOICE-warren-hint-lemonade",
+            "delivery": "older, dry, slightly nasal, natural warmth; clear; no robotic haze",
+            "start_end_time": null,
+            "pronunciation_notes": null,
+            "lip_sync_evidence": null
+          }
+        ],
+        "music_cue": "Match existing approved score if available; no paid generation; avoid masking dialogue",
+        "sfx_cue": "local licensed/created effects only; gate/net/footsteps as appropriate",
+        "room_tone": null,
+        "clean_dialogue_stem_id": null,
+        "mix_report_id": null
+      },
+      "lesson": {
+        "cause": "Seventh lock opens and gate swings wide; preserve seven-lock design.",
+        "consequence": "Carrey dangles over the bridge",
+        "explanation": "Warren teaches leaving room to be wrong; use the approved $100 to $60 example in the appropriate shot",
+        "payoff": "Move through gate; exact prior six lock states must be confirmed."
+      },
+      "review": {
+        "reviewer": null,
+        "date": null,
+        "checks": {
+          "identity": {
+            "result": "pending",
+            "evidence": null
+          },
+          "proportions": {
+            "result": "pending",
+            "evidence": null
+          },
+          "wardrobe": {
+            "result": "pending",
+            "evidence": null
+          },
+          "props": {
+            "result": "pending",
+            "evidence": null
+          },
+          "geography": {
+            "result": "pending",
+            "evidence": null
+          },
+          "camera_light": {
+            "result": "pending",
+            "evidence": null
+          },
+          "action_endpoint": {
+            "result": "pending",
+            "evidence": null
+          },
+          "voice": {
+            "result": "pending",
+            "evidence": null
+          },
+          "clean_audio": {
+            "result": "pending",
+            "evidence": null
+          },
+          "lesson": {
+            "result": "pending",
+            "evidence": null
+          }
+        },
+        "contact_sheet_id": null,
+        "first_pass": null
+      },
+      "calibration_report_id": null,
+      "timecode_s": [
+        149,
+        153
+      ],
+      "draft_note": "Not approved, not rendered. Actual final frame of Gate 6, bridge/set, character positions, light and prior locks must be provided. The locked clip ending at 2:03 is unchanged. Timing can be adjusted after voice stems.",
+      "reference_calibration_candidate": "GC-CAL-20261216-REFS-v1"
+    }
+  ]
+}
