@@ -1,0 +1,128 @@
+{
+  "episode": "EP01",
+  "shots": [
+    {
+      "id": "EP01-G07-S010",
+      "revision": 1,
+      "status": "draft",
+      "cut_type": "scene_start",
+      "previous_approved_shot": null,
+      "refs": [
+        "CARREY-v1",
+        "WARREN-v1",
+        "FARM-GATE-v1",
+        "STYLE-PROOF-v1"
+      ],
+      "start_reference_id": null,
+      "frames": {
+        "first": null,
+        "middle": null,
+        "last": null
+      },
+      "source": {
+        "model": null,
+        "prompt_id": null,
+        "settings": null,
+        "clip_id": null
+      },
+      "state_in": {
+        "character": null,
+        "proportions": null,
+        "wardrobe": null,
+        "props": null,
+        "geography": null,
+        "lighting": null,
+        "action": null,
+        "screen_direction": null
+      },
+      "state_out": {
+        "character": null,
+        "proportions": null,
+        "wardrobe": null,
+        "props": null,
+        "geography": null,
+        "lighting": null,
+        "action": null,
+        "screen_direction": null
+      },
+      "planned_state_changes": [],
+      "camera": {
+        "size": null,
+        "angle": null,
+        "lens": null,
+        "movement": null,
+        "axis": null
+      },
+      "audio": {
+        "dialogue": [
+          {
+            "speaker": "Warren",
+            "voice_preset": "avocado_v2:vdc_22255",
+            "line": "Leave room to be wrong, son.",
+            "take_id": null,
+            "voice_reference_id": null
+          }
+        ],
+        "music_cue": null,
+        "sfx_cue": null,
+        "room_tone": null,
+        "clean_dialogue_stem_id": null,
+        "mix_report_id": null
+      },
+      "lesson": {
+        "cause": "Risk without a margin of safety",
+        "consequence": "Carrey dangles over the bridge",
+        "explanation": "Warren teaches leaving room to be wrong; use the approved $100 to $60 example in the appropriate shot",
+        "payoff": "Safety net and seven-lock gate progression; confirm actual timing with approved source"
+      },
+      "review": {
+        "reviewer": null,
+        "date": null,
+        "checks": {
+          "identity": {
+            "result": "pending",
+            "evidence": null
+          },
+          "proportions": {
+            "result": "pending",
+            "evidence": null
+          },
+          "wardrobe": {
+            "result": "pending",
+            "evidence": null
+          },
+          "props": {
+            "result": "pending",
+            "evidence": null
+          },
+          "geography": {
+            "result": "pending",
+            "evidence": null
+          },
+          "camera_light": {
+            "result": "pending",
+            "evidence": null
+          },
+          "action_endpoint": {
+            "result": "pending",
+            "evidence": null
+          },
+          "voice": {
+            "result": "pending",
+            "evidence": null
+          },
+          "clean_audio": {
+            "result": "pending",
+            "evidence": null
+          },
+          "lesson": {
+            "result": "pending",
+            "evidence": null
+          }
+        },
+        "contact_sheet_id": null,
+        "first_pass": null
+      }
+    }
+  ]
+}
