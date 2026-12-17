@@ -7,6 +7,10 @@ STATE = ("character","proportions","wardrobe","props","geography","lighting","ac
 VOICES = {"Warren":"avocado_v2:vdc_22255","Carrey":"avocado_v2:goofy_clown"}
 def present(value):
     return value is not None and value != "" and value != [] and value != {}
+def filled(value):
+    if isinstance(value, dict): return bool(value) and all(filled(v) for v in value.values())
+    if isinstance(value, list): return bool(value) and all(filled(v) for v in value)
+    return present(value)
 def main():
     if len(sys.argv) != 2:
         print("Usage: python validate_ledger.py <episode-ledger.json>")
@@ -37,9 +41,12 @@ def main():
             if accepted:
                 require(present(line.get("take_id")) and present(line.get("voice_reference_id")) and present(line.get("line")),"dialogue provenance missing")
                 require(checks.get("voice",{}).get("result")=="pass","spoken dialogue must pass voice QC")
+                for k in ("delivery","start_end_time","pronunciation_notes","lip_sync_evidence"):
+                    require(present(line.get(k)),f"dialogue {k} missing")
         if accepted:
             for c in ("reviewer","date","contact_sheet_id"): require(present(r.get(c)),f"missing review {c}")
             require(isinstance(r.get("first_pass"),bool),"first-pass outcome missing")
+            require(present(s.get("calibration_report_id")),"approved calibration report required")
             for f in ("first","middle","last"): require(present(s.get("frames",{}).get(f)),f"missing {f} frame")
             for k in ("model","prompt_id","settings","clip_id"): require(present(s.get("source",{}).get(k)),f"source {k} missing")
             for k in ("size","angle","lens","movement","axis"): require(present(s.get("camera",{}).get(k)),f"camera {k} missing")
@@ -52,7 +59,7 @@ def main():
             require("STYLE-PROOF-v1" in s.get("refs",[]),"canonical style reference missing")
             require(any(a in s.get("refs",[]) for a in ("CARREY-v1","WARREN-v1")),"canonical character reference missing")
             for k in STATE:
-                for side in ("state_in","state_out"): require(present(s.get(side,{}).get(k)),f"{side}.{k} missing")
+                for side in ("state_in","state_out"): require(filled(s.get(side,{}).get(k)),f"{side}.{k} details missing")
             if s.get("cut_type")!="scene_start":
                 p=seen.get(s.get("previous_approved_shot"))
                 require(p is not None and p.get("status")=="approved","previous approved revision missing")
