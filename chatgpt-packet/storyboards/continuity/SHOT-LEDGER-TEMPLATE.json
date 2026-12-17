@@ -26,24 +26,96 @@
         "clip_id": null
       },
       "state_in": {
-        "character": null,
-        "proportions": null,
-        "wardrobe": null,
-        "props": null,
-        "geography": null,
-        "lighting": null,
-        "action": null,
-        "screen_direction": null
+        "character": {
+          "visible_asset_ids": null,
+          "face_hair_eye_identity": null,
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": null,
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": null,
+          "color_material_texture": null,
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": null,
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": null,
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": null
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
       },
       "state_out": {
-        "character": null,
-        "proportions": null,
-        "wardrobe": null,
-        "props": null,
-        "geography": null,
-        "lighting": null,
-        "action": null,
-        "screen_direction": null
+        "character": {
+          "visible_asset_ids": null,
+          "face_hair_eye_identity": null,
+          "expression": null,
+          "pose_hands_eyeline": null
+        },
+        "proportions": {
+          "calibrated_sheet_id": null,
+          "head_body_ratio": null,
+          "eye_spacing_ratio": null,
+          "relative_height_and_scale": null,
+          "permitted_perspective_or_squash": null
+        },
+        "wardrobe": {
+          "costume_version": null,
+          "color_material_texture": null,
+          "condition_accessories": null
+        },
+        "props": {
+          "tracked_props_ids_counts": null,
+          "relative_dimensions": null,
+          "position_orientation_holder": null,
+          "condition_contents": null
+        },
+        "geography": {
+          "set_map_version": null,
+          "character_positions": null,
+          "landmarks_hinge_layout": null
+        },
+        "lighting": {
+          "time_weather": null,
+          "key_direction_color_intensity": null,
+          "grade_reference": null
+        },
+        "action": {
+          "pose_motion_velocity": null,
+          "emotion": null,
+          "visible_cause_effect": null
+        },
+        "screen_direction": {
+          "camera_axis": null,
+          "movement_direction": null,
+          "eyeline_target": null
+        }
       },
       "planned_state_changes": [],
       "camera": {
@@ -60,7 +132,11 @@
             "voice_preset": "avocado_v2:vdc_22255",
             "line": "Leave room to be wrong, son.",
             "take_id": null,
-            "voice_reference_id": null
+            "voice_reference_id": null,
+            "delivery": "older, dry, slightly nasal, natural warmth; clear; no robotic haze",
+            "start_end_time": null,
+            "pronunciation_notes": null,
+            "lip_sync_evidence": null
           }
         ],
         "music_cue": null,
@@ -122,7 +198,8 @@
         },
         "contact_sheet_id": null,
         "first_pass": null
-      }
+      },
+      "calibration_report_id": null
     }
   ]
 }
