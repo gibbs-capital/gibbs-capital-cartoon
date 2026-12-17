@@ -1,0 +1,77 @@
+{
+  "CARREY-v1": {
+    "source": "carrey-reference.webp",
+    "source_git_sha": "45de57e47580fe4f98ff5b4bb8cbbc1b2bfc3dce",
+    "dimensions": [
+      2048,
+      1152
+    ],
+    "approx_sample_srgb": {
+      "shirt_red": "#711e18",
+      "shirt_dark": "#882c27",
+      "undershirt": "#eae2db",
+      "jeans": "#1f3f53",
+      "hair": "#1e0802",
+      "skin": "#fcc8a2",
+      "iris": "#345671"
+    },
+    "image_plane_ratios": {
+      "head_including_hair_height_over_standing_height": 0.419,
+      "eye_center_spacing_over_height": 0.093,
+      "hair_width_over_height": 0.431,
+      "shoulder_width_over_height": 0.221,
+      "hip_y_over_height_from_floor": 0.309
+    }
+  },
+  "WARREN-v1": {
+    "source": "warren-reference.webp",
+    "source_git_sha": "dc65eca33542a0af72f61c31fb7de2497f870ba1",
+    "dimensions": [
+      2048,
+      1152
+    ],
+    "approx_sample_srgb": {
+      "shirt_blue": "#596a74",
+      "overall_denim": "#4f5756",
+      "hair": "#ac9a8c",
+      "skin": "#f8b68a",
+      "boot": "#975c34",
+      "mug": "#f1d5af"
+    },
+    "image_plane_ratios": {
+      "head_including_hair_height_over_standing_height": 0.285,
+      "eye_center_spacing_over_height": 0.073,
+      "hair_width_over_height": 0.211,
+      "shoulder_width_over_height": 0.265,
+      "hip_y_over_height_from_floor": 0.392
+    }
+  },
+  "FARM-GATE-v1": {
+    "source": "gate-setting-reference.webp",
+    "source_git_sha": "f98a5be0ec929735980cde30e39bbffe0ec6ba85",
+    "dimensions": [
+      2048,
+      1152
+    ],
+    "approx_sample_srgb": {
+      "gate_wood": "#60371c",
+      "lock_brass": "#815027",
+      "road": "#e48e45",
+      "barn_red": "#5c251a",
+      "grass": "#554619"
+    },
+    "image_plane_ratios": {
+      "gate_leaf_height_over_width": 0.261,
+      "lock_count": 7,
+      "lock_centers_x_relative_to_leaf_width": [
+        0.233,
+        0.326,
+        0.421,
+        0.516,
+        0.609,
+        0.704,
+        0.797
+      ]
+    }
+  }
+}
