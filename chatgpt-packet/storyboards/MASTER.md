@@ -2,6 +2,7 @@
 **Owner:** Caleb Gibbs / Gibbs Capital. **Target:** 32 × ~5:00 = ~160 minutes of original animated educational storytelling, plus up to 96 Shorts. **Status:** textual storyboards, not rendered films; Caleb approves episodes before production/publishing. This package extends Muse's existing packet without changing any approved video or the live website.
 
 ## Start here
+**Muse ready-to-run zero-cost handoff:** [MUSE-START-HERE.md](continuity/MUSE-START-HERE.md). Verified original visual and voice references, reproducible local calibration and Blender staging scripts, six Gate 7 draft shot records, and the 20-shot benchmark. Use the new handoff before any generation. Actual proof video review and production-quality character mesh/rig work are still pending; no new footage has been approved.
 Read the existing [production instructions](../AGENTS.md), [style and voice](../STYLE-AND-VOICE.md), [episode list](../VIDEO-LIST-PREVIEW.md), [remaining scenes for Ep01](../EP01-REMAINING-SCENES.md), and watch the [approved 33-second proof](../style-proof-33s.mp4). Start with its exact character sheets: [Carrey](../carrey-reference.webp), [Warren](../warren-reference.webp), [gate setting](../gate-setting-reference.webp). Preserve the approved footage.
 - [Season 1 — business fundamentals (01–08)](SEASON-1.md)
 - [Season 2 — valuation (09–16)](SEASON-2.md)
