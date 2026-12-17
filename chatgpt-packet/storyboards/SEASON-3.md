@@ -3,6 +3,13 @@ Draft for review, 16:9, 5:00 target, each beat ≈30s split into action/reaction
 
 ## 17 — He Knocks EVERY Day (Mr. Market)
 **Lesson:** Market quotes are offers, not commands; reassess underlying business rather than reacting automatically.
+
+**Required cause-and-effect teaching beat (1:30–2:30 doorbell):** Carrey treats each changing neighbor quote like a command; revisit unchanged business records.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey thought he had to act every time the neighbor changed his offer. A market price is an offer, not an order; check the business before reacting.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Doorbell rings repeatedly; Carrey ricochets across room to answer every ring, eyes spinning.
 2. 0:30 — Moody neighbor brings $10 offer for Gibblet’s ownership token, cheerfully leaves. Farm works unchanged behind window.
 3. 1:00 — Next day $15, neighbor wears party hat. Carrey tries to sell his toy tractor; hat flies off with door slam.
@@ -17,6 +24,13 @@ Draft for review, 16:9, 5:00 target, each beat ≈30s split into action/reaction
 
 ## 18 — Everything Must Go?! (Fear Sale)
 **Lesson:** Fear can create mispricing, but falling prices also can reflect genuine worsening fundamentals.
+
+**Required cause-and-effect teaching beat (1:30–2:30 two sale signs):** Carrey panics at both discounts; identical stickers hide differing business facts.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Both prices fell, but only one farm's business had seriously changed in our example. A falling price can come from fear or real trouble; find out why before deciding what it means.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — SALE signs whip through a storm; Carrey clings to fence, face stretched by wind.
 2. 0:30 — Gibblet sees two farms priced down from $100 to $60; identical red signs hide different realities.
 3. 1:00 — Farm A retains customers, working equipment and reserves; storm temporary in story. Carrey pokes umbrella at a sturdy barn.
@@ -31,6 +45,13 @@ Draft for review, 16:9, 5:00 target, each beat ≈30s split into action/reaction
 
 ## 19 — Everyone's Buying! (Greed Parade)
 **Lesson:** Popularity and FOMO do not establish value; check actual business performance and avoid rushing.
+
+**Required cause-and-effect teaching beat (1:30–2:30 parade):** Carrey chases crowd and assumes cheering means more earnings; actual records unchanged.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey followed the crowd because he thought everyone else must be right. Popularity moved the price in this story, but it didn't increase the farm's earnings.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Carrey leads cheering parade confidently the wrong way, ends at a goat pen; goat steals his baton.
 2. 0:30 — Gibblet hears crowd praise a farm; share price rises from $10 to $25 in fictional scene. Followers want to join.
 3. 1:00 — Business still earns $1 per share in this example. P/E changes 10×→25×; giant balloons carry tags away.
@@ -45,6 +66,13 @@ Draft for review, 16:9, 5:00 target, each beat ≈30s split into action/reaction
 
 ## 20 — Nothing Happened. He Got Rich. (The Boring Farm Wins)
 **Lesson:** Time and productive reinvestment can compound results, but long holding periods do not guarantee success.
+
+**Required cause-and-effect teaching beat (2:00–2:30 orchard):** Carrey tries making the sprout grow instantly; slow time and productive work produce the result, subject to risks.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey keeps trying to rush a process that takes time. When a business earns money and reinvests it productively, growth can build on earlier growth, but waiting won't fix a failing business.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Carrey stares at sprout, taps stopwatch furiously; cut to vast grown tree partly hiding him, years later.
 2. 0:30 — Gibblet plants small orchard; each year has a realistic amount of work. Carrey tries tugging sprout taller and gets leaves in mouth.
 3. 1:00 — Illustrative savings example: $100 with fixed hypothetical 10% annual growth → $110, then $121; clearly label hypothetical, not a market promise.
@@ -59,6 +87,13 @@ Draft for review, 16:9, 5:00 target, each beat ≈30s split into action/reaction
 
 ## 21 — Sell or Stay? (Sell Rules)
 **Lesson:** Re-evaluate when the underlying investment thesis breaks; selling may also reflect valuation, risk, liquidity or personal circumstances, not emotion alone.
+
+**Required cause-and-effect teaching beat (1:30–2:30 thesis):** Carrey reacts to price while ignoring a real broken fence; compare what actually changed.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “A lower price alone doesn't prove the business got worse. When the reason you originally owned it stops being true, that's a reason to reassess instead of reacting to noise.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Farm model cracks down middle while neighbors scream over harmless price tags; Carrey tries plugging crack with a SALE sticker.
 2. 0:30 — Gibblet records original reasons for ownership: customers, normal profitability, manageable debt. Show three icons and actual records.
 3. 1:00 — Neighbor panics at lower offer, underlying information unchanged in case A. Carrey dons helmet to answer price bell.
@@ -73,6 +108,13 @@ Draft for review, 16:9, 5:00 target, each beat ≈30s split into action/reaction
 
 ## 22 — 8 Years of Waiting (Eight-Year Hold)
 **Lesson:** Use time horizons as review points, not hard promises; continue only when evidence supports the thesis. Muse’s four/eight-year framework is a narrative teaching device, not universal law.
+
+**Required cause-and-effect teaching beat (2:00–2:30 calendar):** Carrey thinks clock alone guarantees recovery; two different farms show time is insufficient.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey thinks eight years will solve everything. Time gives a good business a chance to grow, but a review date is just a reminder to check whether the original reasons still hold.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Carrey races in place on a calendar treadmill, eight years flash; Warren still sipping same cup.
 2. 0:30 — Gibblet describes a fictional farm at year zero, estimated range of value and business reasons. Registers annual check-ins.
 3. 1:00 — Year one: earnings dip after mild drought; investigate cause. Carrey wraps plant in blanket.
@@ -87,6 +129,13 @@ Draft for review, 16:9, 5:00 target, each beat ≈30s split into action/reaction
 
 ## 23 — Only ONE Farm Passed All 3 (Three Checks)
 **Lesson:** Require independent evidence before advancing a candidate; the actual Three Checks names must match Muse/Caleb's course. Do not invent an authoritative checklist.
+
+**Required cause-and-effect teaching beat (2:00–2:30 three checks):** Gibblet treats missing evidence as passed, gate remains closed. Verify actual original criterion labels before rendering.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Two checks passed, but we still don't know the third. An unknown answer isn't a yes; all three need evidence before the farm passes this screen.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Three huge golden stamps slam into paper; third stamp misses and lands on a chicken’s tail.
 2. 0:30 — Gibblet receives three candidate farms and a checklist with exactly three slots. Use verified names from Muse's prior Three Checks episode; until verified, generic CHECK 1/2/3 labels.
 3. 1:00 — Farm A passes check 1 in illustrative scenario; show actual documentary prop corresponding to verified criterion, not an invented definition.
@@ -101,6 +150,13 @@ Draft for review, 16:9, 5:00 target, each beat ≈30s split into action/reaction
 
 ## 24 — The Gold Can (Growth Screen Sieve)
 **Lesson:** Screening flags possible research candidates, not automatic picks; verify financial results, context and value.
+
+**Required cause-and-effect teaching beat (2:00–2:30 gold can):** Gibblet trusts gold screen result before opening records; can contains evidence to verify.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “The sieve helped us find a farm to look at, not a farm we know is worth buying. A screen is a starting point; we still have to check the business and its price.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Large sieve shakes, gold can shoots past Gibblet and lands in hay; a confused chicken wears empty can as hat.
 2. 0:30 — Gibblet faces hundreds of model businesses; too many to inspect all equally. He builds a filter using course-defined screen (verify original thresholds before labeling).
 3. 1:00 — Pass one fictional can with reported sales growing; filter catches it, but Gibblet checks whether growth is actual and comparable.
