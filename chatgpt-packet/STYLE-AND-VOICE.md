@@ -15,6 +15,15 @@ High-quality 3D animated family-movie look: Pixar-grade rendering, warm farm lig
 - Carrey voice: essentially none. Occasional nonverbal reactions only (gasp, whimper, manic giggle) — never dialogue. Ue's earlier reaction voice was `avocado_v2:vdc_11866`; silence is preferred.
 - Music/SFX: playful orchestral cartoon score, coin clatter, chicken squawks, slide whistle, boing, splash, dramatic sting on gate locks. Chant hook: "Seven gates, seven keys — one wrong, no farm, please!"
 
+## Publishing rule
+Nothing gets published to YouTube. At all. This is for Gibbs Capital (family/hub) only.
+
+## Lesson rule
+The lesson needs to be explained as to why Carrey is having his troubles. Gag first, then Warren plainly names why it happened — that explanation is the teaching moment in every scene.
+
+## Voice consistency
+Warren's voice is the established Gibbs Capital Warren voice, identical in every scene/episode. Carrey's voice/reactions are the same established Carrey voice every time. Every scene mirrored consistently: same look, same voices, same structure.
+
 ## Episode structure (every episode)
 1. 0:00–0:03 hook: Carrey mid-disaster, question implied. No intro/logo.
 2. Kid wants something → problem grows → Carrey impulse version backfires funny → Warren asks one question / one dry line → payoff.

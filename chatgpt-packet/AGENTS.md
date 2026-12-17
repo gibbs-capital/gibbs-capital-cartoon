@@ -1,6 +1,6 @@
 # Gibbs Capital Cartoon — ChatGPT Production Packet
 
-You are picking up production of a kids' YouTube cartoon series for Caleb Gibbs (Gibbs Capital). Read this file first, then STYLE-AND-VOICE.md, then VIDEO-LIST-PREVIEW.md.
+You are picking up production of a Gibbs Capital cartoon series for the family/kids. NOTHING gets published to YouTube. At all. This is for Gibbs Capital only (hub/family), million-view standard is a quality bar, not a publishing plan. for Caleb Gibbs (Gibbs Capital). Read this file first, then STYLE-AND-VOICE.md, then VIDEO-LIST-PREVIEW.md.
 
 ## Status (2026-12-16)
 - Style APPROVED by Caleb: 3D animated family-movie look, proof scene `style-proof-33s.mp4` ("perfect, well done on the hook").
@@ -15,5 +15,8 @@ You are picking up production of a kids' YouTube cartoon series for Caleb Gibbs 
 - Episodes 4–6 minutes story; 3 Shorts cut from each. Million-view capable standard (see VIDEO-LIST-PREVIEW.md).
 - Lesson smuggled inside story, never lectured. Story first.
 - Character consistency: use carrey-reference.webp, warren-reference.webp, gate-setting-reference.webp in every generation.
-- Preview before publish. Caleb approves style/episodes before anything goes live or to YouTube.
+- Preview before anything goes live. Caleb approves style/episodes first. NEVER publish to YouTube.
+- Lesson must be EXPLAINED: Warren explains WHY Carrey is having his troubles in each scene — the trouble is the lesson, named plainly after the gag lands.
+- Voices: Warren voice = the established Gibbs Capital Warren voice, same every scene; Carrey voice/reactions = same established Carrey voice every scene. No voice drift.
+- Every scene mirrored consistently: same characters, same farm/gate setting language, same visual style, same structure (hook trouble → Warren explains why → payoff) across all episodes.
 - Keep files under 25 MB for GitHub web upload (CRF 28+).
