@@ -1,8 +1,15 @@
 # Gibbs Capital — Season 2 storyboard
-Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approximately 30-second sequences per five-minute episode. In each sequence use action, reaction and payoff shots. Carrey is silent; Warren has short, dry lines. Use MASTER.md and canonical assets. Educational fictional numbers, not recommendations or forecasts.
+Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approximately 30-second sequences per five-minute episode. In each sequence use action, reaction and payoff shots. Carrey is mostly silent; Warren explicitly explains the cause of the trouble with the original Gibbs Capital voice. Use MASTER.md and canonical assets. Educational fictional numbers, not recommendations or forecasts.
 
 ## 09 — 30 Harvests for ONE Farm?! (P/E)
 **Lesson:** Trailing P/E = price per share divided by actual trailing earnings per share; it is a comparison measure, not a literal payback promise.
+
+**Required cause-and-effect teaching beat (1:00–2:00 price tags):** Carrey blindly grabs a farm with the huge 30× tag despite same $1 earnings; compare prices and earnings together.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Both farms earned one dollar per share, but Carrey was willing to pay thirty dollars for it. P/E tells us how much we're paying for each dollar the business has actually earned.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Gigantic 30× tag lands on Carrey like a cardboard pancake; his eyes poke around it.
 2. 0:30 — Gibblet compares farms with equal fictional annual earnings per share of $1. Prices $10 and $30; identical basket props preserve comparability.
 3. 1:00 — Ten gold basket tokens arranged against $10 price, thirty against $30; Carrey pushes a wheelbarrow of extra baskets, wheel squeals.
@@ -17,6 +24,13 @@ Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approxi
 
 ## 10 — There's Cash IN the Farm (Adjusted Valuation)
 **Lesson:** Cash and debt change economic purchase cost. A simplified net-debt-adjusted comparison is not the same as ordinary P/E or formal EV/EBITDA.
+
+**Required cause-and-effect teaching beat (1:30–2:30 cash and debt):** Gibblet treats equal stickers as equal economic cost; debt ball and cash sack reveal different obligations/resources.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Two farms can have the same price tag but very different cash and debts. Those obligations and available cash change the economic cost; check what's inside the business too.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Cash sack bursts as Gibblet opens a model barn; a labeled debt ball rolls through the opposite door, bumps a hay bale.
 2. 0:30 — Two farms each priced at fictional $100 in equity value; simple identical $10 annual earnings for context.
 3. 1:00 — Farm A has $20 excess cash and no debt. Show $100−$20=$80 illustrative net acquisition cost; chicken bathes in gold confetti.
@@ -31,6 +45,13 @@ Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approxi
 
 ## 11 — $100 Farm for $60 (Margin of Safety)
 **Lesson:** A margin of safety is a buffer between estimated value and price, which can reduce but not eliminate risk.
+
+**Required cause-and-effect teaching beat (2:00–3:00 bridge):** Carrey builds precisely to expected load with no buffer; safe net and revised values show the same principle.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey's bridge had no extra room for a heavier load. Paying less than an estimated value can give us a cushion if our estimate is wrong, but it can't guarantee we won't lose money.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Carrey on a cartoon bridge, eyes huge as oversized load rolls toward him; cut to secure safety net before any fall.
 2. 0:30 — Gibblet measures imaginary truck weight; Warren builds bridge with reserve capacity. Carrey builds miniature bridge exactly the width of one wheel.
 3. 1:00 — Estimated farm value $100, asking price $60: $40 estimated discount, 40% of estimated value. Show clear tagged blocks.
@@ -45,6 +66,13 @@ Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approxi
 
 ## 12 — 3 Doors, 3 Weathers (Bear, Base, Bull)
 **Lesson:** Estimate multiple realistic outcomes; downside matters, outcomes are uncertain, and assumptions should be explicit.
+
+**Required cause-and-effect teaching beat (2:00–3:00 weather doors):** Carrey chooses the sunny door and ignores drought; show why the price becomes risky in poor outcome.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey only counted the sunny-day harvest. A bear case asks what could happen in bad conditions, a base case uses ordinary assumptions, and a bull case asks what a strong year might look like.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — A rain door bursts open; Carrey emerges soaking, umbrella turns inside out.
 2. 0:30 — Gibblet wants to price a farm; three doors match poor, ordinary and strong harvests. Carrey immediately chooses brightest.
 3. 1:00 — Bear case: fictional earnings $5, fewer customers, repair bill; muted light, Carrey shivers in three scarves.
@@ -59,6 +87,13 @@ Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approxi
 
 ## 13 — The PROMISE Pumpkin (Growth Present)
 **Lesson:** Separate demonstrated growth in results from management's hopes; examine profitable sustainable growth and relevant comparisons.
+
+**Required cause-and-effect teaching beat (1:30–2:30 pumpkin):** Carrey trusts inflated promise while real sprouts grow; printed promises collapse, compare recorded results.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey counted a pumpkin that hadn't grown. A promise isn't growth that's happened; check real sales and profits, then treat future growth as an estimate.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Overinflated PROMISE pumpkin deflates in Carrey's face, drapes across his head.
 2. 0:30 — Gibblet sees two fields: real sprouts vs giant painted future pumpkin sign. Carrey takes selfies with painted sign.
 3. 1:00 — Field A recorded last year 10 baskets, this year 12; same measurement, +20% observed growth; leaves gently unfurl.
@@ -73,6 +108,13 @@ Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approxi
 
 ## 14 — Fast Farm, Cheap Price? (PEG Seesaw)
 **Lesson:** PEG compares P/E with an earnings growth rate expressed in percentage points; it is fragile when growth is uncertain or nonpositive.
+
+**Required cause-and-effect teaching beat (1:00–2:30 seesaw):** Gibblet assumes growth rate forecast is certain, causing seesaw to swing wildly when estimate changes.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “PEG compares P/E with an earnings growth rate. If that growth rate is only a guess, the result can change a lot when the business grows slower than expected.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Price-tag seesaw launches a scarecrow into soft hay; Gibblet looks up, chicken lands on his hat.
 2. 0:30 — Two farms: illustrative P/E 20× and expected annual earnings growth 10% vs P/E 20× and growth 20%. Same basis/horizon, explicit estimate.
 3. 1:00 — Use numbered growth blocks on seesaw: 20/10=2 PEG; other seesaw 20/20=1. Wide symmetrical composition.
@@ -87,6 +129,13 @@ Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approxi
 
 ## 15 — Nobody Can Steal This Farm (The Moat)
 **Lesson:** A durable competitive advantage may help retain customers and profits; no moat is permanent.
+
+**Required cause-and-effect teaching beat (2:00–2:30 moat):** Carrey assumes signs and a big fence create a strong advantage, but customers can leave; repeat with actual value.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “A moat is a reason customers keep choosing a business when competitors try to win them away. A pretty fence isn't a moat unless it really protects the business.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Carrey rushes a rival’s silly cart toward castle-farm; bounces from drawbridge into shallow cartoon moat, huge splash.
 2. 0:30 — Gibblet watches customers choose familiar farm with consistent tasty produce, convenient pickup, trustworthy treatment. Rival copies signage.
 3. 1:00 — Demonstrate brand trust: customers return from good experience, not merely logo. Carrey puts six fake logos on one basket; confused goat walks away.
@@ -101,6 +150,13 @@ Draft for Caleb/Muse. 16:9, cinematic original reference-matched 3D, ten approxi
 
 ## 16 — BEST EVER... SNAP (Trap Farm)
 **Lesson:** Cyclical or exceptional peak earnings may make a business appear deceptively cheap; estimate normalized results and downside.
+
+**Required cause-and-effect teaching beat (1:30–2:30 cheese trap):** Carrey chases unusually cheap P/E calculated on peak earnings; ordinary earnings make tag less cheap.
+
+**Warren (exact original Gibbs Capital voice, spoken):** “Carrey judged the farm by its very best harvest. When earnings are unusually high, P/E can look unusually low, so check what the farm normally earns before calling it cheap.”
+
+**Corrected visual replay:** Show the same relevant prop/choice before and after the correction. Match the previous scene's character designs, voice, emotion, object state, lighting and framing continuity. For any relevant Carrey reaction use the original game voice only; do not replace the approved footage without review.
+
 1. 0:00 — Carrey grabs “BEST EVER” cheese on oversized cartoon mousetrap; spring snaps onto foam cheese, he somersaults harmlessly into hay.
 2. 0:30 — A farm advertises exceptional season: fictional earnings $20; asking price $100 looks like 5× P/E.
 3. 1:00 — Gibblet wants price tag; Warren rolls out prior seasons’ actual earnings: $8, $10, $12, $20. Camera overhead clear rows.
