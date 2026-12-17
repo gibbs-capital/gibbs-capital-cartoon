@@ -1,0 +1,466 @@
+{
+  "id": "GC-CAL-20261216-REFS-v1",
+  "status": "reference plates measured; provisional 2D baseline; Caleb/Muse review required",
+  "method": "Manually marked landmarks on 1100x619 previews of exact 2048x1152 reference files. Coordinates x,y from top left. Approximate +/- 3 preview pixels, not exact 3D anatomy. Never infer relative character sizes from independently composed sheets.",
+  "source_preview_size": [
+    1100,
+    619
+  ],
+  "source_original_size": [
+    2048,
+    1152
+  ],
+  "characters": {
+    "CARREY-v1": {
+      "file": "carrey-reference.webp",
+      "git_blob_sha": "45de57e47580fe4f98ff5b4bb8cbbc1b2bfc3dce",
+      "front": {
+        "crop": [
+          90,
+          0,
+          265,
+          360
+        ],
+        "hair_top": [
+          182,
+          3
+        ],
+        "floor": [
+          185,
+          356
+        ],
+        "chin": [
+          186,
+          151
+        ],
+        "hair_left": [
+          103,
+          70
+        ],
+        "hair_right": [
+          255,
+          70
+        ],
+        "eye_left": [
+          168,
+          91
+        ],
+        "eye_right": [
+          201,
+          91
+        ],
+        "eye_left_edges": [
+          [
+            155,
+            82
+          ],
+          [
+            180,
+            102
+          ]
+        ],
+        "shoulder_left": [
+          146,
+          162
+        ],
+        "shoulder_right": [
+          224,
+          162
+        ],
+        "hip_center": [
+          184,
+          247
+        ],
+        "knee_left": [
+          156,
+          290
+        ],
+        "knee_right": [
+          210,
+          290
+        ],
+        "ankle_left": [
+          158,
+          337
+        ],
+        "ankle_right": [
+          214,
+          338
+        ]
+      },
+      "plates": {
+        "front": [
+          90,
+          0,
+          265,
+          360
+        ],
+        "running_profile": [
+          370,
+          0,
+          703,
+          360
+        ],
+        "back": [
+          817,
+          0,
+          980,
+          360
+        ],
+        "happy": [
+          0,
+          350,
+          250,
+          619
+        ],
+        "sad_cloud": [
+          263,
+          323,
+          440,
+          619
+        ],
+        "angry": [
+          438,
+          403,
+          682,
+          619
+        ],
+        "hopeful": [
+          680,
+          335,
+          865,
+          619
+        ],
+        "glee": [
+          864,
+          352,
+          1100,
+          619
+        ]
+      },
+      "identity": "Tousled chestnut-brown hair, thick brows, large blue eyes, freckles, rounded ears, red plaid open rolled-sleeve shirt, white undershirt, blue cuffed jeans, barefoot. Use original style, not a new design.",
+      "colour_sample_points": {
+        "shirt_red": [
+          157,
+          210
+        ],
+        "shirt_dark": [
+          205,
+          213
+        ],
+        "undershirt": [
+          187,
+          215
+        ],
+        "jeans": [
+          196,
+          272
+        ],
+        "hair": [
+          188,
+          32
+        ],
+        "skin": [
+          189,
+          103
+        ],
+        "iris": [
+          167,
+          95
+        ]
+      }
+    },
+    "WARREN-v1": {
+      "file": "warren-reference.webp",
+      "git_blob_sha": "dc65eca33542a0af72f61c31fb7de2497f870ba1",
+      "front": {
+        "crop": [
+          64,
+          0,
+          232,
+          374
+        ],
+        "hair_top": [
+          149,
+          12
+        ],
+        "floor": [
+          145,
+          367
+        ],
+        "chin": [
+          147,
+          113
+        ],
+        "hair_left": [
+          106,
+          47
+        ],
+        "hair_right": [
+          181,
+          47
+        ],
+        "eye_left": [
+          134,
+          61
+        ],
+        "eye_right": [
+          160,
+          61
+        ],
+        "eye_left_edges": [
+          [
+            129,
+            56
+          ],
+          [
+            143,
+            67
+          ]
+        ],
+        "shoulder_left": [
+          99,
+          105
+        ],
+        "shoulder_right": [
+          193,
+          105
+        ],
+        "hip_center": [
+          146,
+          228
+        ],
+        "knee_left": [
+          119,
+          283
+        ],
+        "knee_right": [
+          174,
+          283
+        ],
+        "ankle_left": [
+          117,
+          341
+        ],
+        "ankle_right": [
+          181,
+          341
+        ]
+      },
+      "plates": {
+        "front": [
+          64,
+          0,
+          232,
+          374
+        ],
+        "walking_profile": [
+          324,
+          0,
+          518,
+          372
+        ],
+        "back": [
+          599,
+          0,
+          766,
+          374
+        ],
+        "three_quarter": [
+          855,
+          0,
+          1036,
+          376
+        ],
+        "warm_smile": [
+          108,
+          360,
+          333,
+          619
+        ],
+        "deadpan": [
+          413,
+          358,
+          667,
+          619
+        ],
+        "coffee_sip": [
+          789,
+          366,
+          1021,
+          619
+        ]
+      },
+      "identity": "Silver wavy hair, round brown glasses, white brows and trimmed white facial hair, faded blue work shirt, blue denim bib overalls with brass fasteners, cuffed jeans, brown work boots, cream coffee mug. Warm older farmer.",
+      "colour_sample_points": {
+        "shirt_blue": [
+          102,
+          139
+        ],
+        "overall_denim": [
+          157,
+          199
+        ],
+        "hair": [
+          129,
+          20
+        ],
+        "skin": [
+          151,
+          38
+        ],
+        "boot": [
+          112,
+          354
+        ],
+        "mug": [
+          141,
+          173
+        ]
+      }
+    }
+  },
+  "gate": {
+    "file": "gate-setting-reference.webp",
+    "git_blob_sha": "f98a5be0ec929735980cde30e39bbffe0ec6ba85",
+    "closed_gate_bounds": [
+      311,
+      263,
+      774,
+      384
+    ],
+    "post_left": [
+      268,
+      304
+    ],
+    "post_right": [
+      815,
+      304
+    ],
+    "lock_centers_left_to_right": [
+      [
+        419,
+        329
+      ],
+      [
+        462,
+        329
+      ],
+      [
+        506,
+        329
+      ],
+      [
+        550,
+        329
+      ],
+      [
+        593,
+        329
+      ],
+      [
+        637,
+        329
+      ],
+      [
+        680,
+        329
+      ]
+    ],
+    "landmarks": {
+      "barn": [
+        416,
+        189
+      ],
+      "farmhouse": [
+        658,
+        191
+      ],
+      "cornfield": [
+        904,
+        251
+      ],
+      "large_tree": [
+        99,
+        104
+      ],
+      "path_vanishing_region": [
+        554,
+        253
+      ],
+      "foreground_chickens": [
+        [
+          143,
+          389
+        ],
+        [
+          173,
+          434
+        ],
+        [
+          232,
+          400
+        ]
+      ]
+    },
+    "plates": {
+      "full": [
+        0,
+        0,
+        1100,
+        619
+      ],
+      "closed_gate": [
+        221,
+        218,
+        852,
+        394
+      ],
+      "locks": [
+        395,
+        286,
+        706,
+        357
+      ],
+      "farm_buildings": [
+        286,
+        111,
+        765,
+        243
+      ]
+    },
+    "colour_sample_points": {
+      "gate_wood": [
+        370,
+        275
+      ],
+      "lock_brass": [
+        420,
+        333
+      ],
+      "road": [
+        540,
+        465
+      ],
+      "barn_red": [
+        381,
+        179
+      ],
+      "grass": [
+        816,
+        412
+      ]
+    },
+    "hard_locks": "Seven brass padlocks left-to-right, cross-braced brown gate, large timber posts, path through center; red barn behind left, white farmhouse behind right, corn to right, tree left. Three chickens present in this specific still only. Golden-hour light; plot state may change only as scripted.",
+    "hinge_side": "Unconfirmed; visible hardware right, cannot prove opening mechanism from still. Obtain actual proof/scene endpoint.",
+    "scale_relative_to_carrey": "Unknown; no character in gate reference. Gate geometry is image-plane only."
+  },
+  "unresolved": [
+    "Cross-character height ratio and actual 3D depths",
+    "Neutral orthographic front and side model sheets (running pose is not orthographic)",
+    "Proof video and latest scene endpoint",
+    "Bridge and net geometry, coin sack measurements",
+    "Voice sample listening approval",
+    "Gibblet design if required"
+  ]
+}
